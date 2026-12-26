@@ -1,0 +1,29 @@
+.sound-design-demo { position: relative; }
+.sound-design-demo video { width: 100%; height: auto; border-radius: 2px; }
+.sound-design-demo button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.sound-design-demo button > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 18px;
+  background: var(--bg-primary);
+  border-radius: 2px;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: background 180ms;
+}
+.sound-design-demo button > span::before {
+  content: '';
+  border-block: 6px solid transparent;
+  border-left: 10px solid var(--accent-deep);
+}
+.sound-design-demo button:is(:hover, :focus-visible) > span { background: var(--white); }
+.sound-design-demo__duration { color: var(--text-muted); font: var(--text-xs) var(--font-mono); }

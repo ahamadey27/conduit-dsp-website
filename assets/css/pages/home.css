@@ -22,8 +22,11 @@
 .plugin-card__actions .btn { width: auto; }
 .product-explore { margin-top: 18px; }
 .plugin-card .waitlist-signup { border-top: 1px solid var(--border); padding-top: 18px; margin-top: 22px; }
-.home-about { margin-top: 78px; padding: 62px 0; border-top: 1px solid var(--border); }
-.home-about__text { display: grid; grid-template-columns: .7fr 1.3fr; column-gap: 80px; }
+.home-demo, .home-about { padding: 62px 0; border-top: 1px solid var(--border); }
+.home-demo { margin-top: 78px; }
+.home-demo__inner, .home-about__text { display: grid; grid-template-columns: .7fr minmax(0, 1.3fr); column-gap: 80px; }
+.home-demo__inner { align-items: center; }
+.home-demo p { font-size: clamp(21px, 2vw, 28px); letter-spacing: -.035em; text-wrap: balance; line-height: 1.35; margin-bottom: 24px; }
 .home-about__text .eyebrow { grid-column: 1; }
 .home-about__text > p:not(.eyebrow) { grid-column: 2; color: var(--text-muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
 .home-newsletter { background: var(--accent-deep); color: var(--bg-primary); margin: 8px auto 0; max-width: 1152px; position: relative; overflow: hidden; }
@@ -42,7 +45,9 @@
   .section-index { font-size: 9px; }
   .home-plugins__grid, .plugins-grid { grid-template-columns: 1fr; gap: 46px; }
   .plugin-card__image { height: 290px; padding: 48px 22px; }
-  .home-about { margin-top: 52px; padding: 40px 0 25px; }
+  .home-demo { margin-top: 52px; padding: 40px 0; }
+  .home-demo__inner { grid-template-columns: 1fr; gap: 24px; }
+  .home-about { padding: 40px 0 25px; }
   .home-about__text { display: block; }
   .home-newsletter { margin-inline: 20px; }
   .home-newsletter__inner { display: block; padding: 30px 0; }

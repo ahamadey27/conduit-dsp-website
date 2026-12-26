@@ -28,7 +28,8 @@
   <link rel="stylesheet" href="/assets/css/footer.css">
   <link rel="stylesheet" href="/assets/css/storefront.css?v=20260922-1">
   <link rel="stylesheet" href="/assets/css/cookie-banner.css">
-  <link rel="stylesheet" href="/assets/css/pages/home.css?v=20261114-newsletter">
+  <link rel="stylesheet" href="/assets/css/pages/home.css?v=20261226-demo">
+  <link rel="stylesheet" href="/assets/css/sound-design-demo.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -51,6 +52,7 @@
               <a href="/plugins/robin-control-lite/">Robin Control Lite</a>
             </div>
           </li>
+          <li class="nav-item"><a href="/sample-packs/">Sample Packs</a></li>
           <li class="nav-item"><a href="/updates/">Updates</a></li>
           <li class="nav-item"><a href="/account/" data-store-action="view_account">Account</a></li>
         </ul>
@@ -116,12 +118,34 @@
       </div>
     </section>
 
+    <section class="home-demo" aria-labelledby="demo-title">
+      <div class="container home-demo__inner">
+        <div>
+          <h2 class="eyebrow" id="demo-title">02 / Robin Control in action</h2>
+          <p>Hear how Robin Control varies each footstep, sword strike, and creature roar.</p>
+          <a class="text-link" href="/plugins/robin-control/#walkthrough">Watch the full walkthrough <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="sound-design-demo">
+          <video controls playsinline preload="none"
+            width="1920" height="1080" poster="/assets/images/robin-control-sound-design.jpg?v=15s"
+            aria-label="Robin Control sound design demo">
+            <source src="/assets/video/robin-control-sound-design.mp4" type="video/mp4">
+            <track kind="captions" src="/assets/video/robin-control-sound-design.vtt" srclang="en" label="English">
+            <a href="/assets/video/robin-control-sound-design.mp4">Watch the Robin Control sound design demo</a>
+          </video>
+          <button type="button" hidden aria-label="Play Robin Control sound design demo, 51 seconds">
+            <span>Play demo <span class="sound-design-demo__duration">0:51</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== About Section ========== -->
     <section class="home-about">
       <div class="container">
         <!-- <img src="/assets/images/banner-about.jpg" alt="About Conduit DSP" class="about-banner"> -->
         <div class="home-about__text">
-          <p class="eyebrow">02 / A note from conduit.dsp</p>
+          <p class="eyebrow">03 / A note from conduit.dsp</p>
           <p>We make audio plugins that shorten the path between an idea and the sound in your head. Focused tools, a few unusual ideas, and enough room to make them your own.</p>
           <p>Our newsletter shares occasional plugin tips, new releases, and subscriber offers. You can subscribe at checkout or below and unsubscribe whenever you like.</p>
         </div>
@@ -194,6 +218,7 @@
   <!-- ==================== SCRIPTS ==================== -->
   <script src="/assets/js/storefront.js?v=20261021-rc2"></script>
   <script src="/assets/js/nav.js"></script>
+  <script src="/assets/js/sound-design-demo.js"></script>
   <script src="/assets/js/cookie-banner.js"></script>
 
   <script src="/assets/js/newsletter.js?v=20261114-moonbase"></script>

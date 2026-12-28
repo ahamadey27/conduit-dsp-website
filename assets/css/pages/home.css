@@ -20,6 +20,12 @@
 .plugin-card__meta { margin: 18px 0 22px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
 .plugin-card__actions { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; }
 .plugin-card__actions .btn { width: auto; }
+/* Share the rows above the buttons even when one card's links wrap. */
+@media (min-width: 681px) {
+  .home-plugins__grid .plugin-card { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-self: stretch; }
+  .home-plugins__grid .plugin-card__body { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+  .home-plugins__grid .plugin-card__actions { align-self: start; }
+}
 .product-explore { margin-top: 18px; }
 .plugin-card .waitlist-signup { border-top: 1px solid var(--border); padding-top: 18px; margin-top: 22px; }
 .home-demo, .home-about { padding: 62px 0; border-top: 1px solid var(--border); }
